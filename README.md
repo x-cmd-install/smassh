@@ -37,7 +37,7 @@ Total: **3,135** lines of code across **61** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,063 · **Forks**: 72 · **Open issues**: 64 · **Contributors**: 20
+- **Stars**: 2,062 · **Forks**: 72 · **Open issues**: 64 · **Contributors**: 20
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **3,135** lines of code across **61** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 2 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-15 | 0 | 2 | 1 | 0 | 1 | 4 |
-| last180d | 2026-06-17 | 0 | 4 | 1 | 0 | 1 | 5 |
-| 360d | 2025-12-19 | 0 | 4 | 1 | 2 | 3 | 8 |
-| last720d | 2024-12-24 | 2 | 8 | 1 | 7 | 6 | 30 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 2 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-16 | 0 | 2 | 1 | 0 | 1 | 4 |
+| last180d | 2026-06-18 | 0 | 4 | 1 | 0 | 1 | 5 |
+| 360d | 2025-12-20 | 0 | 4 | 1 | 2 | 3 | 8 |
+| last720d | 2024-12-25 | 2 | 8 | 1 | 7 | 6 | 30 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for smassh lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:58:32Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:51:24Z._
