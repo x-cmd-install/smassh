@@ -125,6 +125,18 @@
     - kraanzu@gmail.com
   licenses:
     - GPL-3.0-or-later
+- repo: nix_stable_26_11
+  srcname: smassh
+  visiblename: smassh
+  version: 3.2.1
+  origversion: null
+  status: newest
+  summary: TUI based typing test application inspired by MonkeyType
+  maintainers:
+    - rickomo.us@gmail.com
+    - kraanzu@gmail.com
+  licenses:
+    - GPL-3.0-or-later
 - repo: nix_unstable
   srcname: smassh
   visiblename: smassh
