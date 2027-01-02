@@ -1,19 +1,17 @@
-- repo: scoop
-  subrepo: main
+- repo: chocolatey
   binname: smassh
-  visiblename: smassh
+  visiblename: Smassh (Portable)
   version: 3.2.1
   origversion: null
   status: newest
-  licenses:
-    - GPL-3.0-only
+  summary: Smassh your Keyboard, TUI Edition
 - repo: alpine_edge
   subrepo: testing
   srcname: smassh
   binname: smassh
   visiblename: smassh
   version: 3.2.1
-  origversion: 3.2.1-r0
+  origversion: 3.2.1-r1
   status: newest
   summary: TUI-based typing test application inspired by MonkeyType
   maintainers:
@@ -26,7 +24,7 @@
   binname: smassh-pyc
   visiblename: smassh-pyc
   version: 3.2.1
-  origversion: 3.2.1-r0
+  origversion: 3.2.1-r1
   status: newest
   summary: Precompiled Python bytecode for smassh
   maintainers:
@@ -59,13 +57,6 @@
     - kraanzu@aur
   licenses:
     - GPL-3.0-only
-- repo: chocolatey
-  binname: smassh
-  visiblename: Smassh (Portable)
-  version: 3.2.1
-  origversion: null
-  status: newest
-  summary: Smassh your Keyboard, TUI Edition
 - repo: nix_stable_24_05
   srcname: smassh
   visiblename: smassh
@@ -162,6 +153,41 @@
     - GPL-3.0-only
   categories:
     - Amusements/Teaching/Language
+- repo: scoop
+  subrepo: main
+  binname: smassh
+  visiblename: smassh
+  version: 3.2.1
+  origversion: null
+  status: newest
+  licenses:
+    - GPL-3.0-only
+- repo: vaur
+  srcname: smassh
+  binname: smassh
+  visiblename: smassh
+  version: 3.2.1
+  origversion: 3.2.1-2
+  status: newest
+  summary: TUI based typing test application inspired by MonkeyType
+  maintainers:
+    - kraanzu@aur
+    - jaxvanyang@aur
+  licenses:
+    - GPL-3.0-only
+- repo: vaur
+  srcname: smassh-bin
+  binname: smassh-bin
+  visiblename: smassh-bin
+  version: 3.2.1
+  origversion: 3.2.1-1
+  status: newest
+  summary: TUI based typing test application inspired by MonkeyType
+  maintainers:
+    - jaxvanyang@aur
+    - kraanzu@aur
+  licenses:
+    - GPL-3.0-only
 - repo: void_x86_64
   subrepo: x86_64
   srcname: smassh
