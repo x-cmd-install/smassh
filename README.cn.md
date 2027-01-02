@@ -37,7 +37,7 @@ x install smassh
 
 ## 流行度
 
-- **Star**: 2,069 · **Fork**: 72 · **开放 issue**: 64 · **贡献者**: 20
+- **Star**: 2,070 · **Fork**: 72 · **开放 issue**: 64 · **贡献者**: 20
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install smassh
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-10-03 | 0 | 2 | 2 | 0 | 1 | 4 |
-| last180d | 2026-07-05 | 0 | 4 | 2 | 0 | 1 | 5 |
-| 360d | 2026-01-06 | 0 | 4 | 2 | 2 | 3 | 8 |
-| last720d | 2025-01-11 | 2 | 8 | 2 | 7 | 6 | 30 |
+| 30d | 2026-12-03 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-11-03 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-10-04 | 0 | 2 | 2 | 0 | 1 | 4 |
+| last180d | 2026-07-06 | 0 | 4 | 2 | 0 | 1 | 5 |
+| 360d | 2026-01-07 | 0 | 4 | 2 | 2 | 3 | 8 |
+| last720d | 2025-01-12 | 2 | 8 | 2 | 7 | 5 | 30 |
 
 ## Release 资产
 
@@ -61,6 +61,16 @@ x install smassh
 | [linux-smassh](https://github.com/kraanzu/smassh/releases/download/v3.2.1/linux-smassh) | 18.6 MiB | `other` |
 | [macos-smassh](https://github.com/kraanzu/smassh/releases/download/v3.2.1/macos-smassh) | 10.3 MiB | `native/darwin/x64` |
 | [windows-smassh.exe](https://github.com/kraanzu/smassh/releases/download/v3.2.1/windows-smassh.exe) | 11.1 MiB | `native/win/x64` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/smassh) 上共有 **17** 个发行版报告此项目。**12** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `3.2.1` | ✅ latest |
+| Void | `3.2.1` | ✅ latest |
+| Alpine edge | `3.2.1` | ✅ latest |
 
 ## 改进这些数据
 
@@ -71,4 +81,4 @@ smassh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T08:07:11Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:34:00Z._
